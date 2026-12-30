@@ -185,7 +185,7 @@ MIT License — see [LICENSE](LICENSE)
 
 ## About NeatLabs™
 
-**NeatLabs™** is a Service-Disabled Veteran-Owned Small Business (SDVOSB) specializing in cybersecurity, AI platform development, and federal compliance consulting.
+**NeatLabs™** is a Veteran-Owned Small Business (VOSB) specializing in cybersecurity, AI platform development, and federal compliance consulting.
 
 Domain Threat Timeline is part of NeatLabs' OSINT tooling portfolio. See also:
 - [MD Mirror](https://github.com/neatlabs/md-mirror) — Markdown security scanner
