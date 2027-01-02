@@ -1830,56 +1830,56 @@ tr.typo-danger {{ background: rgba(232,93,74,0.08); }}
 
 {"" if not whois_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'whois-data\')">📋 WHOIS Data <span id="whois-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('whois-data')">📋 WHOIS Data <span id="whois-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="whois-data"><table class="data-table"><tbody>{whois_html}</tbody></table></div>
 </div>
 '''}
 
 {"" if not dns_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'dns-data\')">🔀 DNS Records <span id="dns-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('dns-data')">🔀 DNS Records <span id="dns-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="dns-data"><table class="data-table"><thead><tr><th>Type</th><th>Value</th></tr></thead><tbody>{dns_html}</tbody></table></div>
 </div>
 '''}
 
 {"" if not cert_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'cert-data\')">🔒 Certificates ({len(report.certificates)}) <span id="cert-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('cert-data')">🔒 Certificates ({len(report.certificates)}) <span id="cert-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="cert-data"><table class="data-table"><thead><tr><th>Subject</th><th>Issuer</th><th>Issued</th><th>Expires</th></tr></thead><tbody>{cert_html}</tbody></table></div>
 </div>
 '''}
 
 {"" if not subs_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'sub-data\')">🌐 Subdomains ({len(report.subdomains)}) <span id="sub-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('sub-data')">🌐 Subdomains ({len(report.subdomains)}) <span id="sub-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="sub-data"><div class="sub-cloud">{subs_html}</div></div>
 </div>
 '''}
 
 {"" if not typo_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'typo-data\')">🎭 Typosquat Detection ({len(typo_resolving)} resolving) <span id="typo-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('typo-data')">🎭 Typosquat Detection ({len(typo_resolving)} resolving) <span id="typo-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="typo-data"><table class="data-table"><thead><tr><th>Domain</th><th>IP Address(es)</th><th>Status</th></tr></thead><tbody>{typo_html}</tbody></table></div>
 </div>
 '''}
 
 {"" if not robots_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'robots-data\')">🤖 robots.txt <span id="robots-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('robots-data')">🤖 robots.txt <span id="robots-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="robots-data">{robots_html}</div>
 </div>
 '''}
 
 {"" if not sectxt_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'sectxt-data\')">🛡️ security.txt (RFC 9116) <span id="sectxt-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('sectxt-data')">🛡️ security.txt (RFC 9116) <span id="sectxt-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="sectxt-data">{sectxt_html}</div>
 </div>
 '''}
 
 {"" if not rdns_html else f'''
 <div class="section">
-    <div class="sec-title collapsible" onclick="toggleSection(\'rdns-data\')">↩️ Reverse DNS <span id="rdns-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
+    <div class="sec-title collapsible" onclick="toggleSection('rdns-data')">↩️ Reverse DNS <span id="rdns-chev" style="margin-left:auto;color:var(--dim)">▾</span></div>
     <div id="rdns-data"><table class="data-table"><thead><tr><th>IP Address</th><th>PTR Record</th></tr></thead><tbody>{rdns_html}</tbody></table></div>
 </div>
 '''}
